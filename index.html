@@ -9,7 +9,7 @@
     :root{--cream:#eeede8;--paper:#ffffff;--brown:#654832;--dark:#3e2b20;--tan:#dedbd2;--muted:#71695f;--line:#e2dfd7}
     *{box-sizing:border-box}
     body{margin:0;background:#fbf8f1;color:var(--dark);font-family:Arial,"Noto Sans Hebrew",sans-serif;line-height:1.6;position:relative}
-    .bg-words{position:fixed;inset:-20px;z-index:0;pointer-events:none;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:4px 0;color:#80694f;opacity:.17;font-size:6px;line-height:1.15;letter-spacing:.15px;white-space:nowrap;transform:rotate(-3deg) scale(1.08);font-weight:400}
+    .bg-words{position:fixed;inset:-20px;z-index:0;pointer-events:none;overflow:hidden;display:flex;flex-direction:column;justify-content:space-around;gap:9px;padding:8px 0;color:#80694f;opacity:.24;font-size:7px;line-height:1.2;letter-spacing:.2px;white-space:nowrap;transform:rotate(-3deg) scale(1.08);font-weight:400}
     .bg-words span{display:block;flex:none;width:max-content;min-width:150%;text-align:right}
         
     header,main,footer{position:relative;z-index:1}
@@ -19,7 +19,7 @@
     .sunflower .petal{fill:#f5df91;stroke:#d6bd78;stroke-width:1.5}
     .sunflower .center{fill:#795638;stroke:#654832;stroke-width:2}
     @media(max-width:650px){.sunflower{width:150px;height:116px;left:6px;top:82px;opacity:1}h1{max-width:75%}}
-    header{position:relative;padding:28px 20px 18px;background:linear-gradient(135deg,#fffdf8,#f3ecdf);border-bottom:1px solid var(--line);overflow:hidden;min-height:230px}
+    header{position:relative;padding:28px 20px 18px;background:linear-gradient(135deg,rgba(255,253,248,.78),rgba(243,236,223,.78));border-bottom:1px solid var(--line);overflow:hidden;min-height:230px}
     .wrap{max-width:1080px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
     .brand{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;color:var(--brown);line-height:1.2}.brand-name{font-size:1.65em;color:var(--dark);display:inline-block}.tag{background:#fffaf3;border:1px solid var(--tan);border-radius:999px;padding:6px 13px;color:var(--muted);font-size:.9rem}
     h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.15;margin:32px 0 10px;color:var(--brown)}.lead{font-size:1.1rem;color:var(--muted);max-width:650px;margin:0}
@@ -27,7 +27,7 @@
     .search{flex:1;min-width:220px}input{width:100%;padding:14px 16px;border:1px solid var(--tan);border-radius:14px;background:var(--paper);font:inherit;color:var(--dark);outline:none}
     input:focus{border-color:var(--brown);box-shadow:0 0 0 3px #65483218}.count{color:var(--muted);font-size:.95rem}
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-    .game{background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 5px 18px #6548320b;display:flex;flex-direction:column;gap:9px}
+    .game{background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 5px 18px #6548320b;display:flex;flex-direction:column;gap:9px}
     .game-art{height:112px;border-radius:16px;background:linear-gradient(135deg,#f3e6d6,#fff8ed);display:grid;place-items:center;font-size:2.8rem}
     .game h2{color:var(--brown);font-size:1.2rem;margin:3px 0}.game p{color:var(--muted);margin:0;flex:1}
     .play{display:inline-block;text-decoration:none;background:var(--brown);color:white;padding:10px 16px;border-radius:12px;text-align:center;font-weight:700;margin-top:8px}
